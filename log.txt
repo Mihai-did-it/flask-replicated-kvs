@@ -1,0 +1,15 @@
+###########################################
+>>> Put apple:strudel into the store
+... Wait for replication
+(sleeping 5 seconds)
+=== Check apple:strudel at replicas alice,bob,carol
+>>> Remove replica carol
+Attempting to kill carol...
+carol killed successfully.
+... Wait for stabilization
+(sleeping 5 seconds)
+>>> Put chocolate:eclair into the store
+[DEBUG] Response Status Code: 503
+[DEBUG] Response Body: {'error': 'Causal dependencies not satisfied; try again later'}
+[ERROR] Unexpected Status Code: 503
+[ERROR] Response Body: {"error":"Causal dependencies not satisfied; try again later"}
